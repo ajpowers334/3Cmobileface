@@ -19,6 +19,12 @@ export default function TabLayout() {
       <Tabs.Screen
         name="index"
         options={{
+          href: null, // Hide from tab bar (it's just a redirect)
+        }}
+      />
+      <Tabs.Screen
+        name="home-page-content"
+        options={{
           title: 'Home',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
         }}
